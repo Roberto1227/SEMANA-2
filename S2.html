@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>SMTR044024</title>
+    <style>
+       /*tipo de letra importada de GoogleFont  */
+        @import url('https://fonts.googleapis.com/css2?family=Mystery+Quest&display=swap');
+        body {
+            background: #f4f4f4;
+            font-family: 'Mystery Quest', sans-serif;
+            margin: 0;
+            padding: 0;
+            /* imagen de fondo de estrellas */
+            background-image: url("https://media.istockphoto.com/id/1509170124/es/vector/espacio-estrellado-cielo-azul-nocturno-patr%C3%B3n-sin-costuras.jpg?s=612x612&w=0&k=20&c=vyjhit-uKWyA63JYMXWrJuZJ8UQXBGAbdr6SAqF82hk=");            
+        }
+        header {
+            background: #61005c;
+            color: #fff;
+            padding: 40px 0;
+            font-size: x-large;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.18); 
+            
+        }
+        /* Estilo de tabla */
+        table {
+            background: #fff;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 2rem auto;
+            box-shadow: 0 4px 16px rgba(97,0,92,0.18);
+            overflow: hidden;
+            width: 650px;
+            font-size: 1.1em;
+            transition: box-shadow 0.3s;
+        }
+        caption {
+            padding: 1%;
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            color: #fffb00;
+            letter-spacing: 1px;
+        }
+        td, th {
+            border: 2px solid #d331b0;
+            padding: 14px 18px;
+            text-align: center;
+            transition: background 0.2s, color 0.2s;
+        }
+        
+        tr:nth-child(even) {
+            background: #f7e6fa; 
+        }
+        tr:first-child td {
+            /* Para que la fila de arriva se distingan y se vea mejor  */
+            background: linear-gradient(90deg, #13034d 60%, #580546 100%);
+            color: #fff;
+            font-size: 1.15em;
+            letter-spacing: 1px;
+        }
+        /* Al pasar el mouse cambia de color */
+        tr:hover td {
+            background: #eae3ff;
+            color: #61005c;
+        }
+        td strong, th strong {
+            color: #dd37b9;
+            text-shadow: 0 1px 2px #000000;
+        }
+        /* Estilo del footer */
+        footer {
+            background: #61005c;
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem 0;
+            font-size: 1.1em;
+            margin-top: 2rem;
+            box-shadow: 0 -4px 12px rgba(0,0,0,0.18);
+        }
+        footer a {
+            color: #fffb00;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            transition: color 0.2s;
+        }
+        footer a:hover {
+            color: #d331b0;
+            text-decoration: underline;
+        }
+        footer p {
+            margin-top: 1rem;
+            font-size: 0.95em;
+            color: #fffb00;
+        }
+    </style>
+</head>
+
+<header>
+    <h1>Semana 2: SMTR044024</h1>
+</header>
+
+<body>   
+    <table border ="2px" width="650" height="250" align="center" cellpadding="10" cellspacing="0">
+        <caption><b>Tabla de ejemplo</b></caption>
+     
+        <!---Se utiliza para la creacion de filas y columnas-->
+       <!---Se utiliza para la creacion de columnas--> 
+        <tr>
+            <td><strong>Nombre</strong></td>
+            <td><strong>Apellido</strong></td>
+            <td colspan="2"><strong>Direccion</strong></td>
+            
+        </tr>
+        <tr>
+            <td>C</td>
+            <td colspan ="2">D</td>
+            <td rowspan="2">E</td>
+        </tr>
+        <tr>
+            <td rowspan="3">F</td>
+            <td>G</td>
+            <td>H</td>
+        </tr>
+        <tr>
+
+            <td colspan="3">I</td>
+            
+        </tr>
+        <!---Se utiliza para la creacion de filas-->
+        <tr>
+            <td colspan="3">9</td>
+        </tr>
+    </table>
+    <!-- Le añadi un footer para por estetica -->
+ <footer>
+        <a href="https://mail.google.com/mail/?view=cm&to=roberto2727chavez@gmail.com" target="_blank">ENVIAR CORREO</a>
+        ||
+        <a href="tel:+1234567890">LLAMAR</a>
+        <p>© Roberto Carlos Chávez. Todos los derechos reservados.</p>
+    </footer>
+</body>
+    
+</body>
+</html>
+
+
+<!--colspan-->
+<!--rowspan-->
+
